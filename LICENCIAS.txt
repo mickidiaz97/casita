@@ -1,0 +1,9 @@
+Casita usa estas piezas de otras personas:
+
+- 7-Zip, de Igor Pavlov (https://www.7-zip.org), compilado a WebAssembly por el proyecto 7z-wasm.
+  Licencia GNU LGPL. El código que abre archivos .rar tiene además la restricción de unRAR:
+  no se puede usar para crear un programa que comprima en formato RAR.
+- Figtree (Erik Kennedy) y Sansita Swashed (Omnibus-Type), tipografías con licencia SIL Open Font License 1.1.
+- Electron, React, electron-updater y las bibliotecas que traen, con licencias MIT, ISC y similares.
+
+Los Sims es una marca de Electronic Arts. Casita no tiene relación con Electronic Arts ni con Maxis.
